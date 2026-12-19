@@ -1,8 +1,8 @@
 # Enterprise AI, Cloud & SaaS TCO Benchmarks (2026)
 
-An open, structured FinOps benchmark dataset comparing real-world **Total Cost of Ownership (TCO)**, unit economics, and billing break-even points across **73 enterprise software, AI infrastructure, and cloud platform pairs**.
+An open, structured FinOps benchmark dataset comparing real-world **Total Cost of Ownership (TCO)**, unit economics, and billing break-even points across **74 enterprise software, AI infrastructure, and cloud platform pairs**.
 
-Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updated: **2026-12-18** · License: **MIT**
+Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updated: **2026-12-19** · License: **MIT**
 
 ## What Is Included
 
@@ -12,7 +12,7 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 
 ## Categories
 
-- [Cloud Infrastructure, Databases & DevOps (42)](#cloud-infrastructure-databases-devops)
+- [Cloud Infrastructure, Databases & DevOps (43)](#cloud-infrastructure-databases-devops)
 - [AI Models, GPU Inference & Media Infrastructure (4)](#ai-models-gpu-inference-media-infrastructure)
 - [Enterprise Cybersecurity & Identity (12)](#enterprise-cybersecurity-identity)
 - [Workflow Automation & AI Agents (7)](#workflow-automation-ai-agents)
@@ -25,6 +25,7 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 
 | Comparison | Reference Scale | Tool A (Annual) | Tool B (Annual) | Annual Cost Advantage | Live Simulator |
 | :--- | :--- | ---: | ---: | :--- | :--- |
+| [**Amazon Connect vs Genesys Cloud CX**](https://mundoscope.com/en/vs/amazon-connect-vs-genesys-cloud/) | 80 Active Voice Hours / Slot / Mo | $2,316/yr | $2,898/yr | **Amazon Connect** (-$582/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-connect-vs-genesys-cloud/?units=100) |
 | [**GroqCloud vs Cerebras Inference**](https://mundoscope.com/en/vs/groq-vs-cerebras/) | 500 1M blended tokens (gpt-oss-120b, 3:1 in/out) | $2,550/yr | $2,700/yr | **GroqCloud** (-$150/yr) | [Interactive TCO](https://mundoscope.com/en/vs/groq-vs-cerebras/?units=3000) |
 | [**Amazon Connect vs Twilio Flex**](https://mundoscope.com/en/vs/amazon-connect-vs-twilio-flex/) | 50,000 Call Minutes | $24,120/yr | $47,280/yr | **Amazon Connect** (-$23,160/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-connect-vs-twilio-flex/?units=600000) |
 | [**AWS CodeBuild vs GitHub Actions**](https://mundoscope.com/en/vs/aws-codebuild-vs-github-actions/) | 10,000 Build Minutes | $600/yr | $720/yr | **AWS CodeBuild** (-$120/yr) | [Interactive TCO](https://mundoscope.com/en/vs/aws-codebuild-vs-github-actions/?units=60000) |
