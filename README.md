@@ -1,8 +1,8 @@
 # Enterprise AI, Cloud & SaaS TCO Benchmarks (2026)
 
-An open, structured FinOps benchmark dataset comparing real-world **Total Cost of Ownership (TCO)**, unit economics, and billing break-even points across **74 enterprise software, AI infrastructure, and cloud platform pairs**.
+An open, structured FinOps benchmark dataset comparing real-world **Total Cost of Ownership (TCO)**, unit economics, and billing break-even points across **77 enterprise software, AI infrastructure, and cloud platform pairs**.
 
-Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updated: **2026-12-19** · License: **MIT**
+Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updated: **2026-12-22** · License: **MIT**
 
 ## What Is Included
 
@@ -12,9 +12,9 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 
 ## Categories
 
-- [Cloud Infrastructure, Databases & DevOps (43)](#cloud-infrastructure-databases-devops)
+- [Cloud Infrastructure, Databases & DevOps (45)](#cloud-infrastructure-databases-devops)
 - [AI Models, GPU Inference & Media Infrastructure (4)](#ai-models-gpu-inference-media-infrastructure)
-- [Enterprise Cybersecurity & Identity (12)](#enterprise-cybersecurity-identity)
+- [Enterprise Cybersecurity & Identity (13)](#enterprise-cybersecurity-identity)
 - [Workflow Automation & AI Agents (7)](#workflow-automation-ai-agents)
 - [SEO, Analytics & Growth Platforms (3)](#seo-analytics-growth-platforms)
 - [Freight, Supply Chain & Global Trade (3)](#freight-supply-chain-global-trade)
@@ -25,6 +25,8 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 
 | Comparison | Reference Scale | Tool A (Annual) | Tool B (Annual) | Annual Cost Advantage | Live Simulator |
 | :--- | :--- | ---: | ---: | :--- | :--- |
+| [**Replicate vs fal.ai**](https://mundoscope.com/en/vs/replicate-vs-fal-ai/) | 100 1,000 Flux Dev images (1280x1024) | $30,000/yr | $60,000/yr | **Replicate** (-$30,000/yr) | [Interactive TCO](https://mundoscope.com/en/vs/replicate-vs-fal-ai/?units=300) |
+| [**AWS Clean Rooms vs Snowflake Data Clean Rooms**](https://mundoscope.com/en/vs/aws-clean-rooms-vs-snowflake-data-clean-rooms/) | 1,000 Monthly 45s SQL Join Queries | $12,840/yr | $3,240/yr | **Snowflake Data Clean Rooms** (-$9,600/yr) | [Interactive TCO](https://mundoscope.com/en/vs/aws-clean-rooms-vs-snowflake-data-clean-rooms/?units=3000) |
 | [**Amazon Connect vs Genesys Cloud CX**](https://mundoscope.com/en/vs/amazon-connect-vs-genesys-cloud/) | 80 Active Voice Hours / Slot / Mo | $2,316/yr | $2,898/yr | **Amazon Connect** (-$582/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-connect-vs-genesys-cloud/?units=100) |
 | [**GroqCloud vs Cerebras Inference**](https://mundoscope.com/en/vs/groq-vs-cerebras/) | 500 1M blended tokens (gpt-oss-120b, 3:1 in/out) | $2,550/yr | $2,700/yr | **GroqCloud** (-$150/yr) | [Interactive TCO](https://mundoscope.com/en/vs/groq-vs-cerebras/?units=3000) |
 | [**Amazon Connect vs Twilio Flex**](https://mundoscope.com/en/vs/amazon-connect-vs-twilio-flex/) | 50,000 Call Minutes | $24,120/yr | $47,280/yr | **Amazon Connect** (-$23,160/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-connect-vs-twilio-flex/?units=600000) |
@@ -32,29 +34,29 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 | [**Together AI vs Fireworks AI**](https://mundoscope.com/en/vs/together-ai-vs-fireworks-ai/) | 150 Million Tokens (70B Model) | $1,620/yr | $1,620/yr | **Parity** ($0/yr diff) | [Interactive TCO](https://mundoscope.com/en/vs/together-ai-vs-fireworks-ai/?units=600) |
 | [**Cloudflare Workers AI vs Groq**](https://mundoscope.com/en/vs/cloudflare-workers-ai-vs-groq/) | 100 Million Blended Tokens (Llama 3.3 70B) | $1,584/yr | $828/yr | **Groq** (-$756/yr) | [Interactive TCO](https://mundoscope.com/en/vs/cloudflare-workers-ai-vs-groq/?units=300) |
 | [**Railway vs Render**](https://mundoscope.com/en/vs/railway-vs-render/) | 1 Workspace Base | $240/yr | $300/yr | **Railway** (-$60/yr) | [Interactive TCO](https://mundoscope.com/en/vs/railway-vs-render/?units=30) |
-| [**Amazon MSK vs Confluent Cloud**](https://mundoscope.com/en/vs/amazon-msk-vs-confluent-cloud/) | 2,160 broker hours (m7g.large) | $10,568/yr | $19,440/yr | **Amazon MSK** (-$8,872/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-msk-vs-confluent-cloud/?units=13680) |
-| [**Amazon Aurora vs CockroachDB**](https://mundoscope.com/en/vs/amazon-aurora-vs-cockroachdb/) | 100 ACU Hours (2 GiB RAM/vCPU mix) | $144/yr | $240/yr | **Amazon Aurora** (-$96/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-aurora-vs-cockroachdb/?units=300) |
+| [**Amazon MSK vs Confluent Cloud**](https://mundoscope.com/en/vs/amazon-msk-vs-confluent-cloud/) | 2,160 broker hours (m7g.large) | $10,568/yr | $6,480/yr | **Confluent Cloud** (-$4,088/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-msk-vs-confluent-cloud/?units=13680) |
+| [**Amazon Aurora vs CockroachDB**](https://mundoscope.com/en/vs/amazon-aurora-vs-cockroachdb/) | 100 ACU Hours (2 GiB RAM/vCPU mix) | $144/yr | $1,200/yr | **Amazon Aurora** (-$1,056/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-aurora-vs-cockroachdb/?units=300) |
 | [**Cursor vs GitHub Copilot**](https://mundoscope.com/en/vs/cursor-vs-github-copilot/) | 25 seat/month | $12,480/yr | $5,928/yr | **GitHub Copilot** (-$6,552/yr) | [Interactive TCO](https://mundoscope.com/en/vs/cursor-vs-github-copilot/?units=300) |
 | [**AWS Glue vs Databricks**](https://mundoscope.com/en/vs/aws-glue-vs-databricks/) | 100 DPU-Hours (Compute) | $528/yr | $420/yr | **Databricks** (-$108/yr) | [Interactive TCO](https://mundoscope.com/en/vs/aws-glue-vs-databricks/?units=300) |
 | [**Datadog vs Amazon CloudWatch**](https://mundoscope.com/en/vs/datadog-vs-amazon-cloudwatch/) | 100 Monitored Hosts | $18,000/yr | $13,800/yr | **Amazon CloudWatch** (-$4,200/yr) | [Interactive TCO](https://mundoscope.com/en/vs/datadog-vs-amazon-cloudwatch/?units=300) |
 | [**Portkey vs Helicone**](https://mundoscope.com/en/vs/portkey-vs-helicone/) | 100 1k logged requests | $696/yr | $1,368/yr | **Portkey** (-$672/yr) | [Interactive TCO](https://mundoscope.com/en/vs/portkey-vs-helicone/?units=1200) |
-| [**Amazon Neptune vs Neo4j AuraDB**](https://mundoscope.com/en/vs/amazon-neptune-vs-neo4j/) | 720 NCU-Hours | $1,897/yr | $1,566/yr | **Neo4j AuraDB** (-$331/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-neptune-vs-neo4j/?units=6000) |
+| [**Amazon Neptune vs Neo4j AuraDB**](https://mundoscope.com/en/vs/amazon-neptune-vs-neo4j/) | 720 NCU-Hours | $1,897/yr | $797/yr | **Neo4j AuraDB** (-$1,100/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-neptune-vs-neo4j/?units=6000) |
 | [**Clerk vs Auth0**](https://mundoscope.com/en/vs/clerk-vs-auth0/) | 25 1k Active Users (MAU) | $6,300/yr | $36,300/yr | **Clerk** (-$30,000/yr) | [Interactive TCO](https://mundoscope.com/en/vs/clerk-vs-auth0/?units=300) |
 | [**AWS Glue vs Azure Data Factory**](https://mundoscope.com/en/vs/aws-glue-vs-azure-data-factory/) | 250 DPU-Hours | $1,320/yr | $750/yr | **Azure Data Factory** (-$570/yr) | [Interactive TCO](https://mundoscope.com/en/vs/aws-glue-vs-azure-data-factory/?units=1200) |
 | [**Amazon EMR vs Google Cloud Dataproc**](https://mundoscope.com/en/vs/aws-emr-vs-google-cloud-dataproc/) | 5,000 vCPU Hour | $570/yr | $600/yr | **Amazon EMR** (-$30/yr) | [Interactive TCO](https://mundoscope.com/en/vs/aws-emr-vs-google-cloud-dataproc/?units=30000) |
 | [**Neon Serverless Postgres vs Supabase**](https://mundoscope.com/en/vs/neon-vs-supabase/) | 250 CU-hours (1 CU = 1 vCPU, 4 GB RAM) | $318/yr | $30,300/yr | **Neon Serverless Postgres** (-$29,982/yr) | [Interactive TCO](https://mundoscope.com/en/vs/neon-vs-supabase/?units=1200) |
 | [**Nebius vs CoreWeave**](https://mundoscope.com/en/vs/nebius-vs-coreweave/) | 720 H100 GPU Hours | $38,880/yr | $53,222/yr | **Nebius** (-$14,342/yr) | [Interactive TCO](https://mundoscope.com/en/vs/nebius-vs-coreweave/?units=3000) |
-| [**Datadog vs Sentry**](https://mundoscope.com/en/vs/datadog-vs-sentry/) | 20 Monitored Hosts | $3,600/yr | $312/yr | **Sentry** (-$3,288/yr) | [Interactive TCO](https://mundoscope.com/en/vs/datadog-vs-sentry/?units=300) |
+| [**Datadog vs Sentry**](https://mundoscope.com/en/vs/datadog-vs-sentry/) | 20 Monitored Hosts | $3,600/yr | $744/yr | **Sentry** (-$2,856/yr) | [Interactive TCO](https://mundoscope.com/en/vs/datadog-vs-sentry/?units=300) |
 | [**Pinecone vs Qdrant Cloud**](https://mundoscope.com/en/vs/pinecone-vs-qdrant/) | 2,000 Thousand Queries (RUs) | $984/yr | $1,140/yr | **Pinecone** (-$156/yr) | [Interactive TCO](https://mundoscope.com/en/vs/pinecone-vs-qdrant/?units=6000) |
 | [**Tavily vs Exa**](https://mundoscope.com/en/vs/tavily-vs-exa/) | 50 1,000 search credits | $5,160/yr | $2,400/yr | **Exa** (-$2,760/yr) | [Interactive TCO](https://mundoscope.com/en/vs/tavily-vs-exa/?units=120) |
 | [**Cloudflare vs Fastly**](https://mundoscope.com/en/vs/cloudflare-vs-fastly/) | 10 Monthly Egress Bandwidth (TB) | $3,000/yr | $15,000/yr | **Cloudflare** (-$12,000/yr) | [Interactive TCO](https://mundoscope.com/en/vs/cloudflare-vs-fastly/?units=30) |
-| [**Amazon Redshift vs Google BigQuery**](https://mundoscope.com/en/vs/amazon-redshift-vs-google-bigquery/) | 3,840 Serverless RPU-Hours (32-RPU baseline = 32 RPU-hrs per active hour) | $20,160/yr | $290,760/yr | **Amazon Redshift** (-$270,600/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-redshift-vs-google-bigquery/?units=15000) |
+| [**Amazon Redshift vs Google BigQuery**](https://mundoscope.com/en/vs/amazon-redshift-vs-google-bigquery/) | 3,840 Serverless RPU-Hours (32-RPU baseline = 32 RPU-hrs per active hour) | $20,160/yr | $25,260/yr | **Amazon Redshift** (-$5,100/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-redshift-vs-google-bigquery/?units=15000) |
 | [**Amazon Redshift vs Snowflake**](https://mundoscope.com/en/vs/amazon-redshift-vs-snowflake/) | 350 Active Compute Hours (32 RPU / 2x ra3.4xlarge equiv.) | $28,859/yr | $51,780/yr | **Amazon Redshift** (-$22,921/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-redshift-vs-snowflake/?units=460) |
 | [**Tigris Data vs Cloudflare R2**](https://mundoscope.com/en/vs/tigris-data-vs-cloudflare-r2/) | 50 TB Stored (with 5M Class A / 50M Class B ops per TB) | $42,000/yr | $33,300/yr | **Cloudflare R2** (-$8,700/yr) | [Interactive TCO](https://mundoscope.com/en/vs/tigris-data-vs-cloudflare-r2/?units=300) |
 | [**Cloudflare Workers vs AWS Lambda**](https://mundoscope.com/en/vs/cloudflare-workers-vs-aws-lambda/) | 10 Million AI Agent Requests / Mo (10s I/O wait, 15ms CPU) | $132/yr | $10,144/yr | **Cloudflare Workers** (-$10,012/yr) | [Interactive TCO](https://mundoscope.com/en/vs/cloudflare-workers-vs-aws-lambda/?units=30) |
 | [**Amazon Bedrock vs Google Cloud Vertex AI**](https://mundoscope.com/en/vs/amazon-bedrock-vs-vertex-ai/) | 250 Million Blended Tokens (Frontier Pro Tier) | $18,000/yr | $13,500/yr | **Google Cloud Vertex AI** (-$4,500/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-bedrock-vs-vertex-ai/?units=1200) |
 | [**Amazon RDS vs Azure SQL Database**](https://mundoscope.com/en/vs/aws-rds-vs-azure-sql-database/) | 16 Provisioned vCPUs (SQL Std LI, 730 hrs/mo) | $35,579/yr | $36,700/yr | **Amazon RDS** (-$1,121/yr) | [Interactive TCO](https://mundoscope.com/en/vs/aws-rds-vs-azure-sql-database/?units=80) |
-| [**Elastic Cloud vs Amazon OpenSearch Service**](https://mundoscope.com/en/vs/elastic-cloud-vs-amazon-opensearch/) | 64 GB RAM / Hour Capacity | $1,180/yr | $184/yr | **Amazon OpenSearch Service** (-$996/yr) | [Interactive TCO](https://mundoscope.com/en/vs/elastic-cloud-vs-amazon-opensearch/?units=312) |
+| [**Elastic Cloud vs Amazon OpenSearch Service**](https://mundoscope.com/en/vs/elastic-cloud-vs-amazon-opensearch/) | 64 GB RAM / Hour Capacity | $1,180/yr | $23/yr | **Amazon OpenSearch Service** (-$1,157/yr) | [Interactive TCO](https://mundoscope.com/en/vs/elastic-cloud-vs-amazon-opensearch/?units=312) |
 | [**Amazon Aurora Serverless vs Neon**](https://mundoscope.com/en/vs/aurora-serverless-vs-neon/) | 720 ACU Hours | $1,562/yr | $916/yr | **Neon** (-$646/yr) | [Interactive TCO](https://mundoscope.com/en/vs/aurora-serverless-vs-neon/?units=3000) |
 | [**Amazon Bedrock vs Azure OpenAI Service**](https://mundoscope.com/en/vs/amazon-bedrock-vs-azure-openai/) | 50 Million Tokens | $3,600/yr | $2,625/yr | **Azure OpenAI Service** (-$975/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-bedrock-vs-azure-openai/?units=300) |
 | [**Vercel vs Cloudflare Pages**](https://mundoscope.com/en/vs/vercel-vs-cloudflare-pages/) | 5 Team Seats | $1,440/yr | $60/yr | **Cloudflare Pages** (-$1,380/yr) | [Interactive TCO](https://mundoscope.com/en/vs/vercel-vs-cloudflare-pages/?units=30) |
@@ -63,7 +65,7 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 | [**Cloudflare R2 vs AWS S3**](https://mundoscope.com/en/vs/cloudflare-r2-vs-aws-s3/) | 50 Stored Terabytes (TB/mo) | $9,000/yr | $13,800/yr | **Cloudflare R2** (-$4,800/yr) | [Interactive TCO](https://mundoscope.com/en/vs/cloudflare-r2-vs-aws-s3/?units=300) |
 | [**Amazon SageMaker vs Google Vertex AI**](https://mundoscope.com/en/vs/sagemaker-vs-vertex-ai/) | 720 GPU Instance Hours / Mo | $61,258/yr | $127,008/yr | **Amazon SageMaker** (-$65,750/yr) | [Interactive TCO](https://mundoscope.com/en/vs/sagemaker-vs-vertex-ai/?units=450) |
 | [**OpenAI vs Anthropic**](https://mundoscope.com/en/vs/openai-vs-anthropic/) | 50 Million Tokens (MTok) | $3,750/yr | $5,400/yr | **OpenAI** (-$1,650/yr) | [Interactive TCO](https://mundoscope.com/en/vs/openai-vs-anthropic/?units=300) |
-| [**Snowflake vs Databricks**](https://mundoscope.com/en/vs/snowflake-vs-databricks/) | 1,000 Credits | $36,276/yr | $6,600/yr | **Databricks** (-$29,676/yr) | [Interactive TCO](https://mundoscope.com/en/vs/snowflake-vs-databricks/?units=3000) |
+| [**Snowflake vs Databricks**](https://mundoscope.com/en/vs/snowflake-vs-databricks/) | 1,000 Credits | $36,276/yr | $26,400/yr | **Databricks** (-$9,876/yr) | [Interactive TCO](https://mundoscope.com/en/vs/snowflake-vs-databricks/?units=3000) |
 | [**Supabase vs Firebase**](https://mundoscope.com/en/vs/supabase-vs-firebase/) | 150 Monthly Active Users (x1,000 MAU) | $6,150/yr | $9,900/yr | **Supabase** (-$3,750/yr) | [Interactive TCO](https://mundoscope.com/en/vs/supabase-vs-firebase/?units=300) |
 | [**RunPod vs Vast.ai**](https://mundoscope.com/en/vs/runpod-vs-vast-ai/) | 720 Monthly GPU Active Hours (H100 / A100 80GB) | $16,330/yr | $12,096/yr | **Vast.ai** (-$4,234/yr) | [Interactive TCO](https://mundoscope.com/en/vs/runpod-vs-vast-ai/?units=3000) |
 | [**RunPod vs Lambda Labs**](https://mundoscope.com/en/vs/runpod-vs-lambda-labs/) | 720 Monthly GPU Active Hours (H100 / A100 80GB) | $16,330/yr | $21,514/yr | **RunPod** (-$5,184/yr) | [Interactive TCO](https://mundoscope.com/en/vs/runpod-vs-lambda-labs/?units=3000) |
@@ -82,6 +84,7 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 
 | Comparison | Reference Scale | Tool A (Annual) | Tool B (Annual) | Annual Cost Advantage | Live Simulator |
 | :--- | :--- | ---: | ---: | :--- | :--- |
+| [**Acronis vs Veeam**](https://mundoscope.com/en/vs/acronis-vs-veeam/) | 50 Protected Workloads (VMs / Servers) | $5,094/yr | $7,752/yr | **Acronis** (-$2,658/yr) | [Interactive TCO](https://mundoscope.com/en/vs/acronis-vs-veeam/?units=120) |
 | [**Pentera vs Horizon3.ai**](https://mundoscope.com/en/vs/pentera-vs-horizon3-ai/) | 1,000 Monitored Assets (IPs & Endpoints) | $66,996/yr | $49,956/yr | **Horizon3.ai** (-$17,040/yr) | [Interactive TCO](https://mundoscope.com/en/vs/pentera-vs-horizon3-ai/?units=3000) |
 | [**TeamViewer vs Splashtop**](https://mundoscope.com/en/vs/teamviewer-vs-splashtop/) | 100 managed endpoints | $1,199/yr | $451/yr | **Splashtop** (-$748/yr) | [Interactive TCO](https://mundoscope.com/en/vs/teamviewer-vs-splashtop/?units=300) |
 | [**TeamViewer vs AnyDesk**](https://mundoscope.com/en/vs/teamviewer-vs-anydesk/) | 15 technician seats | $2,902/yr | $628/yr | **AnyDesk** (-$2,274/yr) | [Interactive TCO](https://mundoscope.com/en/vs/teamviewer-vs-anydesk/?units=18) |
@@ -100,7 +103,7 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 | Comparison | Reference Scale | Tool A (Annual) | Tool B (Annual) | Annual Cost Advantage | Live Simulator |
 | :--- | :--- | ---: | ---: | :--- | :--- |
 | [**LiteLLM vs Portkey**](https://mundoscope.com/en/vs/litellm-vs-portkey/) | 5,000 1,000 Gateway Requests | $30,000/yr | $5,988/yr | **Portkey** (-$24,012/yr) | [Interactive TCO](https://mundoscope.com/en/vs/litellm-vs-portkey/?units=30000) |
-| [**Sierra vs Decagon**](https://mundoscope.com/en/vs/sierra-vs-decagon/) | 35 1,000 Resolved Tickets | $885,000/yr | $465,792/yr | **Decagon** (-$419,208/yr) | [Interactive TCO](https://mundoscope.com/en/vs/sierra-vs-decagon/?units=65) |
+| [**Sierra vs Decagon**](https://mundoscope.com/en/vs/sierra-vs-decagon/) | 35 1,000 Resolved Tickets | $885,000/yr | $643,992/yr | **Decagon** (-$241,008/yr) | [Interactive TCO](https://mundoscope.com/en/vs/sierra-vs-decagon/?units=65) |
 | [**ElevenLabs vs Cartesia**](https://mundoscope.com/en/vs/elevenlabs-vs-cartesia/) | 1,000 1K Characters Generated | $1,224/yr | $1,044/yr | **Cartesia** (-$180/yr) | [Interactive TCO](https://mundoscope.com/en/vs/elevenlabs-vs-cartesia/?units=6000) |
 | [**Langflow (DataStax) vs Flowise**](https://mundoscope.com/en/vs/langflow-vs-flowise/) | 5 10k Agent Predictions (+ Astra Vector Ops) | $495/yr | $780/yr | **Langflow (DataStax)** (-$285/yr) | [Interactive TCO](https://mundoscope.com/en/vs/langflow-vs-flowise/?units=30) |
 | [**Otter.ai vs Fireflies.ai**](https://mundoscope.com/en/vs/otter-ai-vs-fireflies-ai/) | 10 active seats | $4,798/yr | $4,560/yr | **Fireflies.ai** (-$238/yr) | [Interactive TCO](https://mundoscope.com/en/vs/otter-ai-vs-fireflies-ai/?units=60) |
