@@ -1,4 +1,6 @@
 pair_slug,domain,publish_date,tool_a,tool_b,unit_label,default_units,tool_a_annual_usd_default,tool_b_annual_usd_default,winner_default,annual_savings_usd_default,high_scale_units,tool_a_annual_usd_high,tool_b_annual_usd_high,winner_high_scale,annual_savings_usd_high,interactive_calculator_url
+cloudflare-r2-vs-aws-s3,dev-cloud,2026-12-26,Cloudflare R2,AWS S3,TB Stored + 1 TB Egress / mo,5,900,6780,Cloudflare R2,5880,60,10800,81360,Cloudflare R2,70560,https://mundoscope.com/en/vs/cloudflare-r2-vs-aws-s3/
+baseten-vs-modal,dev-cloud,2026-12-23,Baseten,Modal,H100 (80GB) GPU Hours / Month,500,39000,28740,Modal,10260,1200,93600,64776,Modal,28824,https://mundoscope.com/en/vs/baseten-vs-modal/
 replicate-vs-fal-ai,dev-cloud,2026-12-22,Replicate,fal.ai,"1,000 Flux Dev images (1280x1024)",100,30000,60000,Replicate,30000,300,90000,180000,Replicate,90000,https://mundoscope.com/en/vs/replicate-vs-fal-ai/
 aws-clean-rooms-vs-snowflake-data-clean-rooms,dev-cloud,2026-12-20,AWS Clean Rooms,Snowflake Data Clean Rooms,Monthly 45s SQL Join Queries,1000,12840,3240,Snowflake Data Clean Rooms,9600,3000,38520,9720,Snowflake Data Clean Rooms,28800,https://mundoscope.com/en/vs/aws-clean-rooms-vs-snowflake-data-clean-rooms/
 amazon-connect-vs-genesys-cloud,dev-cloud,2026-12-19,Amazon Connect,Genesys Cloud CX,Active Voice Hours / Slot / Mo,80,2316,2898,Amazon Connect,582,100,2894,2933,Amazon Connect,39,https://mundoscope.com/en/vs/amazon-connect-vs-genesys-cloud/
@@ -36,7 +38,6 @@ amazon-bedrock-vs-azure-openai,dev-cloud,2026-10-27,Amazon Bedrock,Azure OpenAI 
 vercel-vs-cloudflare-pages,dev-cloud,2026-10-26,Vercel,Cloudflare Pages,Team Seats,5,1440,60,Cloudflare Pages,1380,30,7440,60,Cloudflare Pages,7380,https://mundoscope.com/en/vs/vercel-vs-cloudflare-pages/
 astronomer-vs-aws-mwaa,dev-cloud,2026-10-25,Astronomer,AWS MWAA,active worker hours,720,4183,5515,Astronomer,1332,3000,7740,7020,AWS MWAA,720,https://mundoscope.com/en/vs/astronomer-vs-aws-mwaa/
 aws-emr-vs-databricks,dev-cloud,2026-10-24,AWS EMR,Databricks,Cluster Hours (m5.4xlarge base),1000,11520,14184,AWS EMR,2664,3000,34560,42552,AWS EMR,7992,https://mundoscope.com/en/vs/aws-emr-vs-databricks/
-cloudflare-r2-vs-aws-s3,dev-cloud,2026-10-23,Cloudflare R2,AWS S3,Stored Terabytes (TB/mo),50,9000,13800,Cloudflare R2,4800,300,54000,82800,Cloudflare R2,28800,https://mundoscope.com/en/vs/cloudflare-r2-vs-aws-s3/
 sagemaker-vs-vertex-ai,dev-cloud,2026-10-22,Amazon SageMaker,Google Vertex AI,GPU Instance Hours / Mo,720,61258,127008,Amazon SageMaker,65750,450,38286,79380,Amazon SageMaker,41094,https://mundoscope.com/en/vs/sagemaker-vs-vertex-ai/
 openai-vs-anthropic,dev-cloud,2026-10-20,OpenAI,Anthropic,Million Tokens (MTok),50,3750,5400,OpenAI,1650,300,22500,32400,OpenAI,9900,https://mundoscope.com/en/vs/openai-vs-anthropic/
 snowflake-vs-databricks,dev-cloud,2026-10-18,Snowflake,Databricks,Credits,1000,36276,26400,Databricks,9876,3000,108276,79200,Databricks,29076,https://mundoscope.com/en/vs/snowflake-vs-databricks/
@@ -48,6 +49,7 @@ langsmith-vs-langfuse,visual-ai,2026-11-15,LangSmith,Langfuse,"1,000 Traces",100
 fal-ai-vs-baseten,visual-ai,2026-11-05,Fal.ai,Baseten,H100 GPU Hours / mo,100,5400,7800,Fal.ai,2400,300,16200,23400,Fal.ai,7200,https://mundoscope.com/en/vs/fal-ai-vs-baseten/
 elevenlabs-vs-murf-ai,visual-ai,2026-10-15,ElevenLabs,Murf.ai,Monthly Generated Audio (Minutes),300,912,780,Murf.ai,132,720,1819,1385,Murf.ai,434,https://mundoscope.com/en/vs/elevenlabs-vs-murf-ai/
 photoroom-vs-comfyui,visual-ai,2026-10-11,PhotoRoom,ComfyUI (Cloud GPU),Monthly Product Images Processed (in Thousands),30,7548,1164,ComfyUI (Cloud GPU),6384,120,26988,3756,ComfyUI (Cloud GPU),23232,https://mundoscope.com/en/vs/photoroom-vs-comfyui/
+cloudflare-waf-vs-aws-waf,cybersecurity,2026-12-25,Cloudflare WAF,AWS WAF,Million Requests / mo,100,2400,900,AWS WAF,1500,300,2400,2340,AWS WAF,60,https://mundoscope.com/en/vs/cloudflare-waf-vs-aws-waf/
 acronis-vs-veeam,cybersecurity,2026-12-21,Acronis,Veeam,Protected Workloads (VMs / Servers),50,5094,7752,Acronis,2658,120,12226,18605,Acronis,6379,https://mundoscope.com/en/vs/acronis-vs-veeam/
 pentera-vs-horizon3-ai,cybersecurity,2026-12-15,Pentera,Horizon3.ai,Monitored Assets (IPs & Endpoints),1000,66996,49956,Horizon3.ai,17040,3000,120996,99876,Horizon3.ai,21120,https://mundoscope.com/en/vs/pentera-vs-horizon3-ai/
 teamviewer-vs-splashtop,cybersecurity,2026-12-10,TeamViewer,Splashtop,managed endpoints,100,1199,451,Splashtop,748,300,2375,835,Splashtop,1540,https://mundoscope.com/en/vs/teamviewer-vs-splashtop/
@@ -68,7 +70,8 @@ langflow-vs-flowise,automation,2026-11-03,Langflow (DataStax),Flowise,10k Agent 
 otter-ai-vs-fireflies-ai,automation,2026-10-21,Otter.ai,Fireflies.ai,active seats,10,4798,4560,Fireflies.ai,238,60,16792,15960,Fireflies.ai,832,https://mundoscope.com/en/vs/otter-ai-vs-fireflies-ai/
 make-vs-zapier,automation,2026-10-14,Make,Zapier,Monthly Automated Tasks (in Thousands),50,636,4668,Make,4032,300,3276,25068,Make,21792,https://mundoscope.com/en/vs/make-vs-zapier/
 make-vs-n8n,automation,2026-10-13,Make,n8n,Monthly Automated Tasks (in Thousands),50,636,438,n8n,198,300,3276,1188,n8n,2088,https://mundoscope.com/en/vs/make-vs-n8n/
-ahrefs-vs-semrush,marketing,2026-12-02,Ahrefs,Semrush,active seats,3,2988,3299,Ahrefs,311,12,7308,8159,Ahrefs,851,https://mundoscope.com/en/vs/ahrefs-vs-semrush/
+optimizely-vs-vwo,marketing,2026-12-28,Optimizely,VWO,10K Monthly Tracked Users (MTUs),25,61200,16500,VWO,44700,90,139200,51600,VWO,87600,https://mundoscope.com/en/vs/optimizely-vs-vwo/
+ahrefs-vs-semrush,marketing,2026-12-27,Ahrefs,Semrush,Active Team Seats,3,4428,5508,Ahrefs,1080,6,6588,8388,Ahrefs,1800,https://mundoscope.com/en/vs/ahrefs-vs-semrush/
 hubspot-vs-salesforce,marketing,2026-10-30,HubSpot,Salesforce Sales Cloud,Sales Pro Seats,20,25200,41580,HubSpot,16380,60,73200,120780,HubSpot,47580,https://mundoscope.com/en/vs/hubspot-vs-salesforce/
 surferseo-vs-semrush,marketing,2026-10-12,SurferSEO,Semrush,Monthly Optimized Articles Published,30,1500,2489,SurferSEO,989,120,2796,4919,SurferSEO,2123,https://mundoscope.com/en/vs/surferseo-vs-semrush/
 project44-vs-fourkites,logistics,2026-11-23,project44,FourKites,tracked shipments / month,5000,154992,186000,project44,31008,30000,679992,816000,project44,136008,https://mundoscope.com/en/vs/project44-vs-fourkites/
@@ -76,3 +79,5 @@ loop-returns-vs-happy-returns,logistics,2026-10-16,Loop Returns,Happy Returns,Mo
 freightos-vs-flexport,logistics,2026-10-11,Freightos,Flexport,Monthly Ocean/Air Shipments (TEU / Bookings),12,1740,3870,Freightos,2130,60,8700,18750,Freightos,10050,https://mundoscope.com/en/vs/freightos-vs-flexport/
 avalara-vs-stripe-tax,policy,2026-10-15,Stripe Tax,Avalara,Monthly Taxed Transactions,800,4800,6360,Stripe Tax,1560,3000,18000,15600,Avalara,2400,https://mundoscope.com/en/vs/avalara-vs-stripe-tax/
 samsara-vs-motive,mobility,2026-10-15,Samsara,Motive,Active Fleet Vehicles (Trucks / Vans),35,17640,14700,Motive,2940,120,60480,50400,Motive,10080,https://mundoscope.com/en/vs/samsara-vs-motive/
+crusoe-cloud-vs-lambda-labs,energy-grid,2026-12-29,Crusoe Cloud,Lambda Labs,H100 SXM GPU-Hours / mo,1000,54000,55080,Crusoe Cloud,1080,6000,324000,330480,Crusoe Cloud,6480,https://mundoscope.com/en/vs/crusoe-cloud-vs-lambda-labs/
+coreweave-vs-lambda-labs,energy-grid,2026-12-24,CoreWeave,Lambda Labs,H100 GPU-Hours / Month,1000,96840,55080,Lambda Labs,41760,6000,581040,330480,Lambda Labs,250560,https://mundoscope.com/en/vs/coreweave-vs-lambda-labs/

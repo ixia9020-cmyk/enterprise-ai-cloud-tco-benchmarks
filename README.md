@@ -1,8 +1,8 @@
 # Enterprise AI, Cloud & SaaS TCO Benchmarks (2026)
 
-An open, structured FinOps benchmark dataset comparing real-world **Total Cost of Ownership (TCO)**, unit economics, and billing break-even points across **77 enterprise software, AI infrastructure, and cloud platform pairs**.
+An open, structured FinOps benchmark dataset comparing real-world **Total Cost of Ownership (TCO)**, unit economics, and billing break-even points across **82 enterprise software, AI infrastructure, and cloud platform pairs**.
 
-Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updated: **2026-12-22** · License: **MIT**
+Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updated: **2026-12-29** · License: **MIT**
 
 ## What Is Included
 
@@ -12,19 +12,22 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 
 ## Categories
 
-- [Cloud Infrastructure, Databases & DevOps (45)](#cloud-infrastructure-databases-devops)
+- [Cloud Infrastructure, Databases & DevOps (46)](#cloud-infrastructure-databases-devops)
 - [AI Models, GPU Inference & Media Infrastructure (4)](#ai-models-gpu-inference-media-infrastructure)
-- [Enterprise Cybersecurity & Identity (13)](#enterprise-cybersecurity-identity)
+- [Enterprise Cybersecurity & Identity (14)](#enterprise-cybersecurity-identity)
 - [Workflow Automation & AI Agents (7)](#workflow-automation-ai-agents)
-- [SEO, Analytics & Growth Platforms (3)](#seo-analytics-growth-platforms)
+- [SEO, Analytics & Growth Platforms (4)](#seo-analytics-growth-platforms)
 - [Freight, Supply Chain & Global Trade (3)](#freight-supply-chain-global-trade)
 - [Trade Compliance & Tax Infrastructure (1)](#trade-compliance-tax-infrastructure)
 - [Fleet Telematics & Autonomous Mobility (1)](#fleet-telematics-autonomous-mobility)
+- [Energy Grid & Industrial Infrastructure (2)](#energy-grid-industrial-infrastructure)
 
 ## Cloud Infrastructure, Databases & DevOps
 
 | Comparison | Reference Scale | Tool A (Annual) | Tool B (Annual) | Annual Cost Advantage | Live Simulator |
 | :--- | :--- | ---: | ---: | :--- | :--- |
+| [**Cloudflare R2 vs AWS S3**](https://mundoscope.com/en/vs/cloudflare-r2-vs-aws-s3/) | 5 TB Stored + 1 TB Egress / mo | $900/yr | $6,780/yr | **Cloudflare R2** (-$5,880/yr) | [Interactive TCO](https://mundoscope.com/en/vs/cloudflare-r2-vs-aws-s3/?units=60) |
+| [**Baseten vs Modal**](https://mundoscope.com/en/vs/baseten-vs-modal/) | 500 H100 (80GB) GPU Hours / Month | $39,000/yr | $28,740/yr | **Modal** (-$10,260/yr) | [Interactive TCO](https://mundoscope.com/en/vs/baseten-vs-modal/?units=1200) |
 | [**Replicate vs fal.ai**](https://mundoscope.com/en/vs/replicate-vs-fal-ai/) | 100 1,000 Flux Dev images (1280x1024) | $30,000/yr | $60,000/yr | **Replicate** (-$30,000/yr) | [Interactive TCO](https://mundoscope.com/en/vs/replicate-vs-fal-ai/?units=300) |
 | [**AWS Clean Rooms vs Snowflake Data Clean Rooms**](https://mundoscope.com/en/vs/aws-clean-rooms-vs-snowflake-data-clean-rooms/) | 1,000 Monthly 45s SQL Join Queries | $12,840/yr | $3,240/yr | **Snowflake Data Clean Rooms** (-$9,600/yr) | [Interactive TCO](https://mundoscope.com/en/vs/aws-clean-rooms-vs-snowflake-data-clean-rooms/?units=3000) |
 | [**Amazon Connect vs Genesys Cloud CX**](https://mundoscope.com/en/vs/amazon-connect-vs-genesys-cloud/) | 80 Active Voice Hours / Slot / Mo | $2,316/yr | $2,898/yr | **Amazon Connect** (-$582/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-connect-vs-genesys-cloud/?units=100) |
@@ -62,7 +65,6 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 | [**Vercel vs Cloudflare Pages**](https://mundoscope.com/en/vs/vercel-vs-cloudflare-pages/) | 5 Team Seats | $1,440/yr | $60/yr | **Cloudflare Pages** (-$1,380/yr) | [Interactive TCO](https://mundoscope.com/en/vs/vercel-vs-cloudflare-pages/?units=30) |
 | [**Astronomer vs AWS MWAA**](https://mundoscope.com/en/vs/astronomer-vs-aws-mwaa/) | 720 active worker hours | $4,183/yr | $5,515/yr | **Astronomer** (-$1,332/yr) | [Interactive TCO](https://mundoscope.com/en/vs/astronomer-vs-aws-mwaa/?units=3000) |
 | [**AWS EMR vs Databricks**](https://mundoscope.com/en/vs/aws-emr-vs-databricks/) | 1,000 Cluster Hours (m5.4xlarge base) | $11,520/yr | $14,184/yr | **AWS EMR** (-$2,664/yr) | [Interactive TCO](https://mundoscope.com/en/vs/aws-emr-vs-databricks/?units=3000) |
-| [**Cloudflare R2 vs AWS S3**](https://mundoscope.com/en/vs/cloudflare-r2-vs-aws-s3/) | 50 Stored Terabytes (TB/mo) | $9,000/yr | $13,800/yr | **Cloudflare R2** (-$4,800/yr) | [Interactive TCO](https://mundoscope.com/en/vs/cloudflare-r2-vs-aws-s3/?units=300) |
 | [**Amazon SageMaker vs Google Vertex AI**](https://mundoscope.com/en/vs/sagemaker-vs-vertex-ai/) | 720 GPU Instance Hours / Mo | $61,258/yr | $127,008/yr | **Amazon SageMaker** (-$65,750/yr) | [Interactive TCO](https://mundoscope.com/en/vs/sagemaker-vs-vertex-ai/?units=450) |
 | [**OpenAI vs Anthropic**](https://mundoscope.com/en/vs/openai-vs-anthropic/) | 50 Million Tokens (MTok) | $3,750/yr | $5,400/yr | **OpenAI** (-$1,650/yr) | [Interactive TCO](https://mundoscope.com/en/vs/openai-vs-anthropic/?units=300) |
 | [**Snowflake vs Databricks**](https://mundoscope.com/en/vs/snowflake-vs-databricks/) | 1,000 Credits | $36,276/yr | $26,400/yr | **Databricks** (-$9,876/yr) | [Interactive TCO](https://mundoscope.com/en/vs/snowflake-vs-databricks/?units=3000) |
@@ -84,6 +86,7 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 
 | Comparison | Reference Scale | Tool A (Annual) | Tool B (Annual) | Annual Cost Advantage | Live Simulator |
 | :--- | :--- | ---: | ---: | :--- | :--- |
+| [**Cloudflare WAF vs AWS WAF**](https://mundoscope.com/en/vs/cloudflare-waf-vs-aws-waf/) | 100 Million Requests / mo | $2,400/yr | $900/yr | **AWS WAF** (-$1,500/yr) | [Interactive TCO](https://mundoscope.com/en/vs/cloudflare-waf-vs-aws-waf/?units=300) |
 | [**Acronis vs Veeam**](https://mundoscope.com/en/vs/acronis-vs-veeam/) | 50 Protected Workloads (VMs / Servers) | $5,094/yr | $7,752/yr | **Acronis** (-$2,658/yr) | [Interactive TCO](https://mundoscope.com/en/vs/acronis-vs-veeam/?units=120) |
 | [**Pentera vs Horizon3.ai**](https://mundoscope.com/en/vs/pentera-vs-horizon3-ai/) | 1,000 Monitored Assets (IPs & Endpoints) | $66,996/yr | $49,956/yr | **Horizon3.ai** (-$17,040/yr) | [Interactive TCO](https://mundoscope.com/en/vs/pentera-vs-horizon3-ai/?units=3000) |
 | [**TeamViewer vs Splashtop**](https://mundoscope.com/en/vs/teamviewer-vs-splashtop/) | 100 managed endpoints | $1,199/yr | $451/yr | **Splashtop** (-$748/yr) | [Interactive TCO](https://mundoscope.com/en/vs/teamviewer-vs-splashtop/?units=300) |
@@ -114,7 +117,8 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 
 | Comparison | Reference Scale | Tool A (Annual) | Tool B (Annual) | Annual Cost Advantage | Live Simulator |
 | :--- | :--- | ---: | ---: | :--- | :--- |
-| [**Ahrefs vs Semrush**](https://mundoscope.com/en/vs/ahrefs-vs-semrush/) | 3 active seats | $2,988/yr | $3,299/yr | **Ahrefs** (-$311/yr) | [Interactive TCO](https://mundoscope.com/en/vs/ahrefs-vs-semrush/?units=12) |
+| [**Optimizely vs VWO**](https://mundoscope.com/en/vs/optimizely-vs-vwo/) | 25 10K Monthly Tracked Users (MTUs) | $61,200/yr | $16,500/yr | **VWO** (-$44,700/yr) | [Interactive TCO](https://mundoscope.com/en/vs/optimizely-vs-vwo/?units=90) |
+| [**Ahrefs vs Semrush**](https://mundoscope.com/en/vs/ahrefs-vs-semrush/) | 3 Active Team Seats | $4,428/yr | $5,508/yr | **Ahrefs** (-$1,080/yr) | [Interactive TCO](https://mundoscope.com/en/vs/ahrefs-vs-semrush/?units=6) |
 | [**HubSpot vs Salesforce Sales Cloud**](https://mundoscope.com/en/vs/hubspot-vs-salesforce/) | 20 Sales Pro Seats | $25,200/yr | $41,580/yr | **HubSpot** (-$16,380/yr) | [Interactive TCO](https://mundoscope.com/en/vs/hubspot-vs-salesforce/?units=60) |
 | [**SurferSEO vs Semrush**](https://mundoscope.com/en/vs/surferseo-vs-semrush/) | 30 Monthly Optimized Articles Published | $1,500/yr | $2,489/yr | **SurferSEO** (-$989/yr) | [Interactive TCO](https://mundoscope.com/en/vs/surferseo-vs-semrush/?units=120) |
 
@@ -137,6 +141,13 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 | Comparison | Reference Scale | Tool A (Annual) | Tool B (Annual) | Annual Cost Advantage | Live Simulator |
 | :--- | :--- | ---: | ---: | :--- | :--- |
 | [**Samsara vs Motive**](https://mundoscope.com/en/vs/samsara-vs-motive/) | 35 Active Fleet Vehicles (Trucks / Vans) | $17,640/yr | $14,700/yr | **Motive** (-$2,940/yr) | [Interactive TCO](https://mundoscope.com/en/vs/samsara-vs-motive/?units=120) |
+
+## Energy Grid & Industrial Infrastructure
+
+| Comparison | Reference Scale | Tool A (Annual) | Tool B (Annual) | Annual Cost Advantage | Live Simulator |
+| :--- | :--- | ---: | ---: | :--- | :--- |
+| [**Crusoe Cloud vs Lambda Labs**](https://mundoscope.com/en/vs/crusoe-cloud-vs-lambda-labs/) | 1,000 H100 SXM GPU-Hours / mo | $54,000/yr | $55,080/yr | **Crusoe Cloud** (-$1,080/yr) | [Interactive TCO](https://mundoscope.com/en/vs/crusoe-cloud-vs-lambda-labs/?units=6000) |
+| [**CoreWeave vs Lambda Labs**](https://mundoscope.com/en/vs/coreweave-vs-lambda-labs/) | 1,000 H100 GPU-Hours / Month | $96,840/yr | $55,080/yr | **Lambda Labs** (-$41,760/yr) | [Interactive TCO](https://mundoscope.com/en/vs/coreweave-vs-lambda-labs/?units=6000) |
 
 ## Methodology & Verification
 
