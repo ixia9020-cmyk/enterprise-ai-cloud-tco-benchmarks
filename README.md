@@ -1,8 +1,8 @@
 # Enterprise AI, Cloud & SaaS TCO Benchmarks (2026)
 
-An open, structured FinOps benchmark dataset comparing real-world **Total Cost of Ownership (TCO)**, unit economics, and billing break-even points across **82 enterprise software, AI infrastructure, and cloud platform pairs**.
+An open, structured FinOps benchmark dataset comparing real-world **Total Cost of Ownership (TCO)**, unit economics, and billing break-even points across **85 enterprise software, AI infrastructure, and cloud platform pairs**.
 
-Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updated: **2026-12-29** · License: **MIT**
+Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updated: **2027-01-01** · License: **MIT**
 
 ## What Is Included
 
@@ -12,7 +12,7 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 
 ## Categories
 
-- [Cloud Infrastructure, Databases & DevOps (46)](#cloud-infrastructure-databases-devops)
+- [Cloud Infrastructure, Databases & DevOps (48)](#cloud-infrastructure-databases-devops)
 - [AI Models, GPU Inference & Media Infrastructure (4)](#ai-models-gpu-inference-media-infrastructure)
 - [Enterprise Cybersecurity & Identity (14)](#enterprise-cybersecurity-identity)
 - [Workflow Automation & AI Agents (7)](#workflow-automation-ai-agents)
@@ -20,12 +20,14 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 - [Freight, Supply Chain & Global Trade (3)](#freight-supply-chain-global-trade)
 - [Trade Compliance & Tax Infrastructure (1)](#trade-compliance-tax-infrastructure)
 - [Fleet Telematics & Autonomous Mobility (1)](#fleet-telematics-autonomous-mobility)
-- [Energy Grid & Industrial Infrastructure (2)](#energy-grid-industrial-infrastructure)
+- [Energy Grid & Industrial Infrastructure (3)](#energy-grid-industrial-infrastructure)
 
 ## Cloud Infrastructure, Databases & DevOps
 
 | Comparison | Reference Scale | Tool A (Annual) | Tool B (Annual) | Annual Cost Advantage | Live Simulator |
 | :--- | :--- | ---: | ---: | :--- | :--- |
+| [**Amazon SageMaker vs Azure Machine Learning**](https://mundoscope.com/en/vs/sagemaker-vs-azure-ml/) | 500 Active T4 GPU Hours / Month | $4,440/yr | $1,944/yr | **Azure Machine Learning** (-$2,496/yr) | [Interactive TCO](https://mundoscope.com/en/vs/sagemaker-vs-azure-ml/?units=1200) |
+| [**Amazon Aurora vs Google Cloud SQL**](https://mundoscope.com/en/vs/amazon-aurora-vs-google-cloud-sql/) | 8 HA vCPUs (1:8 RAM) | $18,821/yr | $15,678/yr | **Google Cloud SQL** (-$3,143/yr) | [Interactive TCO](https://mundoscope.com/en/vs/amazon-aurora-vs-google-cloud-sql/?units=40) |
 | [**Cloudflare R2 vs AWS S3**](https://mundoscope.com/en/vs/cloudflare-r2-vs-aws-s3/) | 5 TB Stored + 1 TB Egress / mo | $900/yr | $6,780/yr | **Cloudflare R2** (-$5,880/yr) | [Interactive TCO](https://mundoscope.com/en/vs/cloudflare-r2-vs-aws-s3/?units=60) |
 | [**Baseten vs Modal**](https://mundoscope.com/en/vs/baseten-vs-modal/) | 500 H100 (80GB) GPU Hours / Month | $39,000/yr | $28,740/yr | **Modal** (-$10,260/yr) | [Interactive TCO](https://mundoscope.com/en/vs/baseten-vs-modal/?units=1200) |
 | [**Replicate vs fal.ai**](https://mundoscope.com/en/vs/replicate-vs-fal-ai/) | 100 1,000 Flux Dev images (1280x1024) | $30,000/yr | $60,000/yr | **Replicate** (-$30,000/yr) | [Interactive TCO](https://mundoscope.com/en/vs/replicate-vs-fal-ai/?units=300) |
@@ -146,6 +148,7 @@ Maintained by [Mundoscope Research](https://mundoscope.com/en/vs/) · Last updat
 
 | Comparison | Reference Scale | Tool A (Annual) | Tool B (Annual) | Annual Cost Advantage | Live Simulator |
 | :--- | :--- | ---: | ---: | :--- | :--- |
+| [**WattTime API vs Electricity Maps**](https://mundoscope.com/en/vs/watttime-vs-electricity-maps/) | 5 Monitored Grid Zones | $15,600/yr | $32,520/yr | **WattTime API** (-$16,920/yr) | [Interactive TCO](https://mundoscope.com/en/vs/watttime-vs-electricity-maps/?units=15) |
 | [**Crusoe Cloud vs Lambda Labs**](https://mundoscope.com/en/vs/crusoe-cloud-vs-lambda-labs/) | 1,000 H100 SXM GPU-Hours / mo | $54,000/yr | $55,080/yr | **Crusoe Cloud** (-$1,080/yr) | [Interactive TCO](https://mundoscope.com/en/vs/crusoe-cloud-vs-lambda-labs/?units=6000) |
 | [**CoreWeave vs Lambda Labs**](https://mundoscope.com/en/vs/coreweave-vs-lambda-labs/) | 1,000 H100 GPU-Hours / Month | $96,840/yr | $55,080/yr | **Lambda Labs** (-$41,760/yr) | [Interactive TCO](https://mundoscope.com/en/vs/coreweave-vs-lambda-labs/?units=6000) |
 
